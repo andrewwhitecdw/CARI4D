@@ -74,16 +74,8 @@
         "Date03_Sub03_chairwood_lift"
     ],
     "test": [
-        "Date03_Sub03_backpack_back",
-        "Date03_Sub03_backpack_hand",
-        "Date03_Sub03_backpack_hug",
         "Date03_Sub03_boxlarge",
         "Date03_Sub03_boxlong",
-        "Date03_Sub03_boxmedium",
-        "Date03_Sub03_chairblack_hand",
-        "Date03_Sub03_chairblack_lift",
-        "Date03_Sub03_chairwood_hand",
-        "Date03_Sub03_chairwood_lift",
         "Date03_Sub03_chairwood_sit",
         "Date03_Sub03_monitor_move",
         "Date03_Sub03_plasticcontainer",
